@@ -1,1 +1,1 @@
-MinedIn is the project for calculating the mined result in USD. The implementation is based on open API of pools and exchangers.
+ 
