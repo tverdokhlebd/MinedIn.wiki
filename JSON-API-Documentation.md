@@ -18,7 +18,7 @@ Example: https://minedin.herokuapp.com/api/coins
 
 Sample Response:
 
-`{"error":false,"data":[{"id":"ETH","name":"Ethereum","symbol":"ETH","website":"https://www.ethereum.org"}]}`
+`{"error":false,"data":[{"id":"BTC","name":"Bitcoin","symbol":"BTC","website":"https://bitcoin.org","enabled":false},{"id":"ETH","name":"Ethereum","symbol":"ETH","website":"https://www.ethereum.org","enabled":true},{"id":"XMR","name":"Monero","symbol":"XMR","website":"https://getmonero.org","enabled":true}]}`
 
 ## Pool types
 
